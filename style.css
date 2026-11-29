@@ -442,9 +442,8 @@ html[lang="ar"] .loc-btn { font-size: 19px; padding: 16px 34px; }
   transform: translateX(-50%);
   filter: drop-shadow(0 20px 30px rgba(0,0,0,.5));
 }
-.ribbon.reveal { transform: translateX(-60px); }
-/* Arabic: slide in from the right, otherwise the page becomes wider than the phone */
-html[dir="rtl"] .ribbon.reveal:not(.visible) { transform: translateX(60px); }
+/* no sideways movement: it made the Arabic page wider than the phone */
+.ribbon.reveal { transform: translateY(40px); }
 .ribbon.reveal.visible { transform: none; }
 .ribbon.visible img { animation: wave 7s ease-in-out infinite; }
 
