@@ -233,7 +233,7 @@ function showQuote(i) {
 }
 function restartQuotes() {
   clearInterval(qTimer);
-  qTimer = setInterval(() => showQuote((qi + 1) % quotes.length), 2000);
+  qTimer = setInterval(() => showQuote((qi + 1) % quotes.length), 2700);
 }
 restartQuotes();
 

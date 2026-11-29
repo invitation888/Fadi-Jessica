@@ -176,7 +176,7 @@ html[lang="ar"] .gate-hint { font-size: 20px; text-indent: 0; }
 /* =========================================================
    LAYOUT
    ========================================================= */
-main { position: relative; z-index: 2; }
+main { position: relative; z-index: 2; overflow-x: clip; }
 
 .section {
   max-width: 560px;
@@ -443,6 +443,8 @@ html[lang="ar"] .loc-btn { font-size: 19px; padding: 16px 34px; }
   filter: drop-shadow(0 20px 30px rgba(0,0,0,.5));
 }
 .ribbon.reveal { transform: translateX(-60px); }
+/* Arabic: slide in from the right, otherwise the page becomes wider than the phone */
+html[dir="rtl"] .ribbon.reveal:not(.visible) { transform: translateX(60px); }
 .ribbon.reveal.visible { transform: none; }
 .ribbon.visible img { animation: wave 7s ease-in-out infinite; }
 
