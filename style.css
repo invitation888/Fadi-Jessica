@@ -419,6 +419,11 @@ html[lang="ar"] .loc-btn { font-size: 19px; padding: 16px 34px; }
 /* =========================================================
    RIBBON
    ========================================================= */
+/* the same arrow under the other sections */
+.section .scroll-arrow { position: relative; z-index: 4; bottom: auto; left: auto; margin: 34px auto 0; }
+.location-section, .image-section { padding-bottom: 40px; }
+.image-section .sub { margin-bottom: 0; }
+
 .date-section { padding-bottom: 0; }
 .ribbon {
   position: relative; z-index: 3;
