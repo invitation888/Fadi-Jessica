@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fadi &amp; Jessica · Engagement</title>
+  <meta name="description" content="Fadi &amp; Jessica's Engagement — Saturday, 19 December 2026 · 9:00 PM" />
+
+  <!-- Link preview (WhatsApp, Instagram, Facebook, iMessage…)
+       Replace YOUR-SITE-URL with the real address once the site is online -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Fadi &amp; Jessica · Engagement ♥" />
+  <meta property="og:description" content="Saturday, 19 December 2026 · 9:00 PM" />
+  <meta property="og:url" content="https://YOUR-SITE-URL/" />
+  <meta property="og:image" content="https://YOUR-SITE-URL/images/wine.jpg" />
+  <meta property="og:image:alt" content="Candlelight and wine" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://YOUR-SITE-URL/images/wine.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'%3E%3Cpath fill='%23b4495d' d='M50 85 C20 62 4 45 4 26 C4 12 15 4 27 4 C37 4 45 10 50 18 C55 10 63 4 73 4 C85 4 96 12 96 26 C96 45 80 62 50 85Z'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- ============ LANGUAGE BUTTON ============ -->
+  <button class="lang-btn" id="langBtn" aria-label="Switch language">العربية</button>
+
+  <!-- ============ VIDEO INTRO ============ -->
+  <div id="intro" class="intro">
+    <video id="introVideo" muted src="intro.mp4#t=0.6" playsinline webkit-playsinline disablepictureinpicture preload="auto"></video>
+    <!-- Tap screen: one tap starts the video and the song together -->
+    <div class="intro-gate" id="introGate">
+      <p class="gate-hint" data-i18n="gateHint">Tap to open</p>
+    </div>
+  </div>
+
+  <!-- Song (starts after the video) -->
+  <audio id="song" src="first.mp3" loop preload="auto"></audio>
+  <button class="music-btn" id="musicBtn" aria-label="Pause music">
+    <svg class="icon-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+    <svg class="icon-play" viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+  </button>
+
+  <main id="site">
+
+    <!-- ============ 1. OPENING CARD ============ -->
+    <section class="hero">
+      <div class="opening invite reveal">
+        <div class="card-text">
+          <h1 class="ct-names script">
+            <span data-i18n="groom">Fadi</span>
+            <span class="amp">&amp;</span>
+            <span data-i18n="bride">Jessica</span>
+          </h1>
+          <p class="ct-body" data-i18n="openBody">joyfully invite you to celebrate their</p>
+          <p class="ct-event script" data-i18n="openEvent">Engagement</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. DATE / CALENDAR ============ -->
+    <section class="section date-section">
+      <h2 class="script section-title reveal" data-i18n="saveTitle">Join Us On</h2>
+      <!--p class="sub reveal" data-i18n="saveSub">A night to celebrate love</p-->
+
+      <div class="calendar reveal">
+        <div class="cal-month" data-i18n="calMonth">December 2026</div>
+        <div class="cal-grid">
+          <span class="d" data-i18n="dMon">Mon</span><span class="d" data-i18n="dTue">Tue</span><span class="d" data-i18n="dWed">Wed</span>
+          <span class="d" data-i18n="dThu">Thu</span><span class="d" data-i18n="dFri">Fri</span><span class="d" data-i18n="dSat">Sat</span><span class="d" data-i18n="dSun">Sun</span>
+          <span>14</span><span>15</span><span>16</span><span>17</span><span>18</span>
+          <span class="the-day">
+            19
+            <svg viewBox="0 0 100 90" class="cal-heart"><path d="M50 85 C20 62 4 45 4 26 C4 12 15 4 27 4 C37 4 45 10 50 18 C55 10 63 4 73 4 C85 4 96 12 96 26 C96 45 80 62 50 85Z"/></svg>
+          </span>
+          <span>20</span>
+        </div>
+        <div class="cal-foot">
+          <span class="cal-time" data-i18n="openTime">at nine o’clock in the evening</span>
+          <span class="cal-month-name script" data-i18n="calFoot">December</span>
+        </div>
+      </div>
+
+      <div class="countdown reveal" id="countdown">
+        <div><b id="cd-days">00</b><span data-i18n="cdDays">Days</span></div>
+        <div><b id="cd-hours">00</b><span data-i18n="cdHours">Hours</span></div>
+        <div><b id="cd-mins">00</b><span data-i18n="cdMins">Minutes</span></div>
+        <div><b id="cd-secs">00</b><span data-i18n="cdSecs">Seconds</span></div>
+      </div>
+      <p class="countdown-note reveal" id="cd-note" data-i18n="cdNote">until we celebrate together</p>
+    </section>
+
+    <!-- ============ RIBBON ============ -->
+    <div class="ribbon reveal">
+      <img src="images/ribbon.png" alt="" />
+    </div>
+
+    <!-- ============ 3. LOCATION ============ -->
+    <section class="section location-section">
+      <p class="loc-label reveal" data-i18n="locLabel">Location</p>
+      <h3 class="loc-name reveal" data-i18n="locName">Levant Restaurant</h3>
+      <p class="loc-place reveal" data-i18n="locPlace">Al Jalaa Sporting Club · Aleppo, Syria</p>
+      <figure class="loc-image framed reveal">
+        <!-- Venue photo -->
+        <img src="images/building.jpg" alt="The venue" />
+      </figure>
+      <a class="loc-btn reveal" href="https://maps.app.goo.gl/VzLFyd347e5u5x2n8?g_st=atm" target="_blank" rel="noopener" data-i18n="mapBtn">Show on map</a>
+    </section>
+
+    <!-- ============ 4. WINE IMAGE ============ -->
+    <section class="section image-section">
+      <figure class="framed reveal">
+        <img src="images/wine.jpg" alt="Candlelight and wine" />
+      </figure>
+      <p class="sub reveal" data-i18n="wineSub">Raise your glass to love, laughter and happily ever after</p>
+    </section>
+
+    <!-- ============ 5. LOVE QUOTES ============ -->
+    <section class="section quotes-section">
+      <div class="quotes reveal" id="quotes">
+        <blockquote class="active" data-i18n="q1">“Every love story is beautiful, but theirs is our favourite.”</blockquote>
+        <blockquote data-i18n="q2">“Two hearts, one promise, a lifetime of love.”</blockquote>
+        <blockquote data-i18n="q3">“And so the adventure begins.”</blockquote>
+        <blockquote data-i18n="q4">“Where there is love, there is life.”</blockquote>
+        <blockquote data-i18n="q5">“Forever starts tonight.”</blockquote>
+      </div>
+      <div class="quote-dots" id="quote-dots"></div>
+    </section>
+
+    <!-- ============ 6. RSVP ============ -->
+    <section class="section rsvp-section">
+      <h2 class="rsvp-title reveal" data-i18n="rsvpTitle">We Hope to See You</h2>
+
+      <div class="rsvp-card reveal" id="rsvp">
+        <h3 class="script rsvp-head" data-i18n="rsvpHead">Confirm Your Attendance</h3>
+        <p class="rsvp-before" data-i18n="rsvpBefore">Please RSVP before 8th December 2026</p>
+
+        <form id="rsvpForm" class="rsvp-form" novalidate>
+          <label class="f-label" for="fName" data-i18n="fName">Your name</label>
+          <input class="f-input" id="fName" name="name" type="text" autocomplete="name" required />
+          <p class="f-error" id="nameError" data-i18n="fNameError">Please write your name</p>
+
+          <p class="f-label" data-i18n="fAttend">Will you be attending?</p>
+          <label class="f-radio"><input type="radio" name="attending" value="yes" checked /> <span data-i18n="fYes">Joyfully accepts</span></label>
+          <label class="f-radio"><input type="radio" name="attending" value="no" /> <span data-i18n="fNo">Regretfully declines</span></label>
+
+          <button class="f-send" type="submit" id="fSend" data-i18n="fSend">Send RSVP</button>
+          <p class="f-error" id="sendError" data-i18n="fSendError">Something went wrong, please try again.</p>
+        </form>
+
+        <div class="rsvp-done" id="doneYes">
+          <p class="script rsvp-head" data-i18n="thanksTitle">Thank you!</p>
+          <p class="rsvp-before" data-i18n="thanksYes">We can’t wait to celebrate with you.</p>
+        </div>
+        <div class="rsvp-done" id="doneNo">
+          <p class="script rsvp-head" data-i18n="thanksTitle2">Thank you</p>
+          <p class="rsvp-before" data-i18n="thanksNo">We will miss you, thank you for letting us know.</p>
+        </div>
+        <div class="rsvp-done" id="rsvpClosed">
+          <p class="rsvp-before" data-i18n="rsvpClosed">RSVP is now closed.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
